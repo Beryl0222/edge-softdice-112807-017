@@ -132,11 +132,39 @@
       "positive"
     ]
   ],
+  "compare_heads": [
+    [
+      "incumbent",
+      "logits_a",
+      "logits_b"
+    ],
+    [
+      "probe",
+      "challenger_a",
+      "challenger_b"
+    ]
+  ],
+  "unknown_positive_counts": {
+    "P": [
+      0,
+      1
+    ],
+    "Q": [
+      1,
+      1
+    ],
+    "R": [
+      0,
+      0
+    ]
+  },
   "tensors": [
     "logits_a",
     "logits_b",
     "weights",
     "grad",
-    "thresholds"
+    "thresholds",
+    "challenger_a",
+    "challenger_b"
   ]
 }
