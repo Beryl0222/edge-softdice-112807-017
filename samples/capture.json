@@ -1,0 +1,128 @@
+{
+  "pixel_rows": [
+    [
+      0,
+      1,
+      "P",
+      "pos"
+    ],
+    [
+      0,
+      2,
+      "P",
+      "unknown"
+    ],
+    [
+      0,
+      3,
+      "P",
+      "neg"
+    ],
+    [
+      1,
+      0,
+      "Q",
+      "pos"
+    ],
+    [
+      1,
+      1,
+      "R",
+      "neg"
+    ],
+    [
+      0,
+      2,
+      "P",
+      "unknown"
+    ],
+    [
+      1,
+      2,
+      "Q",
+      "unknown"
+    ],
+    [
+      1,
+      1,
+      "R",
+      "neg"
+    ],
+    [
+      1,
+      3,
+      "Q",
+      "pos"
+    ],
+    [
+      1,
+      4,
+      "R",
+      "neg"
+    ]
+  ],
+  "blocks": [
+    [
+      "left",
+      "logits_a",
+      0,
+      5
+    ],
+    [
+      "right",
+      "logits_b",
+      5,
+      10
+    ]
+  ],
+  "alpha": 0.7,
+  "beta": 0.3,
+  "miss_upper": 0.21,
+  "role": {
+    "P": "rim",
+    "Q": "rim",
+    "R": "seal"
+  },
+  "active_samples": 6,
+  "events": [
+    [
+      "evaluate",
+      1
+    ],
+    [
+      "train",
+      1,
+      "left"
+    ],
+    [
+      "supersede",
+      [
+        1,
+        0
+      ],
+      "P",
+      "pos"
+    ],
+    [
+      "evaluate",
+      2
+    ],
+    [
+      "adopt",
+      2
+    ],
+    [
+      "train",
+      2,
+      "right"
+    ]
+  ],
+  "supersede_precedence": "published-last",
+  "tensors": [
+    "logits_a",
+    "logits_b",
+    "weights",
+    "grad",
+    "thresholds"
+  ]
+}

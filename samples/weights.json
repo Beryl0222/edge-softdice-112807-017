@@ -1,0 +1,14 @@
+{
+  "dtype": "float64",
+  "shape": [
+    5
+  ],
+  "values": [
+    1,
+    2,
+    1,
+    4,
+    0.25
+  ],
+  "sha256": "62fb7b735e8e05d67ccec67670d70fa83f08c5a7668280c1c0f17cfbc8bb248c"
+}
