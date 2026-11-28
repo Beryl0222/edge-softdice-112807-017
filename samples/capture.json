@@ -118,6 +118,20 @@
     ]
   ],
   "supersede_precedence": "published-last",
+  "additional_completion": [
+    [
+      "left",
+      0,
+      2,
+      "negative"
+    ],
+    [
+      "right",
+      1,
+      2,
+      "positive"
+    ]
+  ],
   "tensors": [
     "logits_a",
     "logits_b",
